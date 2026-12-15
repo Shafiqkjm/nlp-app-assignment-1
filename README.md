@@ -18,7 +18,7 @@ A question-answering agent for BITS Pilani student policies. It routes each ques
 ## Running it in the Remote Lab
 
 ```bash
-git clone https://github.com/ShafiqKjm/nlp-app-assignment-1.git
+git clone https://github.com/Shafiqkjm/nlp-app-assignment-1.git
 cd nlp-app-assignment-1
 pip install -r requirements.txt
 ```
