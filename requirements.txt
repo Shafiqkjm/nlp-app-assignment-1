@@ -1,12 +1,21 @@
-PyMuPDF>=1.24
-rank-bm25>=0.2.2
-sentence-transformers>=2.7
-faiss-cpu>=1.8
-transformers>=4.43
-accelerate>=0.30
-sentencepiece
-torch>=2.1
-numpy
-pandas
-tabulate
-streamlit>=1.30
+# Versions we tested the notebook with. torch is the CPU build (the lab VM has no GPU);
+# on a GPU machine, install torch separately for your CUDA version.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+transformers==4.57.6
+sentence-transformers==5.1.2
+huggingface-hub<1.0
+tokenizers==0.22.2
+safetensors==0.7.0
+accelerate==1.10.1
+sentencepiece==0.2.2
+faiss-cpu==1.13.0
+rank-bm25==0.2.2
+PyMuPDF==1.26.5
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+tabulate==0.9.0
+streamlit==1.50.0
+click==8.1.8
